@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: light --default;
+}
+@import url("https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap");
+
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  --color-primary: #caeb66;
+  --color-secondary: teal;
+}
+body {
+  font-family: "Urbanist", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+/* Active NavLink styling */
+.navbar li a.active {
+  background-color: #caeb66;
+  color: black;
+  border-radius: 0.5rem;
+}
+
+.navbar li a {
+  transition: all 0.3s ease;
+}
+
+.navbar li a:hover {
+  background-color: #caeb66;
+  color: black;
+  border-radius: 0.5rem;
+}
+
+/* Make Sign In and Sign Up buttons match nav link font size */
+.navbar-end .btn {
+  font-size: 0.875rem; /* 14px - matches DaisyUI menu default */
+  font-weight: 400;
+}
